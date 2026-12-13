@@ -61,7 +61,7 @@ SEGMENTS = [
 # Text overlays, anchored to a segment by name (start = that segment's start + offset).
 # Lines come from the brief's English storytelling; nothing is attributed to the models.
 TEXT_LINES = [
-    dict(start_seg="IMG_5621", offset=0.15, dur=3.4, y=1380, lines=["This is your sign", "to bring that idea to life."]),
+    dict(start_seg="IMG_5621", offset=0.15, dur=2.4, y=1380, lines=["This is your sign", "to bring that idea to life."]),
     dict(start_seg="IMG_5665", offset=0.20, dur=2.2, y=1380, lines=["For me, it started with a vision."]),
     dict(start_seg="IMG_5663", offset=0.20, dur=2.6, y=1380, lines=["To bring culture, creativity", "and community together."]),
     dict(start_seg="IMG_5628", offset=0.10, dur=1.5, y=1380, lines=["From the smallest details\u2026"]),
