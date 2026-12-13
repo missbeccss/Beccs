@@ -17,7 +17,7 @@ First-cut draft. Not the final edit. Four versions render with identical visual 
 - `scripts/build_draft.py` — re-renders everything from the source files
 
 ## Duration
-44.2 seconds. Long enough to show the process, the photographs and the closing message, short enough to stay in the 25–45 s range. The draft could be cut shorter if the photo reveals are trimmed.
+41.9 seconds. Long enough to show the process, the photographs and the closing message, short enough to stay in the 25–45 s range. The draft could be cut shorter if the photo reveals are trimmed.
 
 ## Opening hook
 "This is your sign / to bring that idea to life." over a laughing portrait, then the veil moment. The inspiration reference uses a question-led opening; this draft keeps the brief's own line and avoids copying the reference wording.
@@ -26,7 +26,9 @@ First-cut draft. Not the final edit. Four versions render with identical visual 
 Beauty and sisterhood first, then the process (unpacking, makeup, the photographer directing), then the final photographs. Each final photograph follows the behind-the-scenes moment it matches:
 - PHOTO_01 (seated group with tray) follows IMG_5670 (group composed on set).
 - PHOTO_03 (coffee ceremony) follows IMG_5628 (coffee pour).
-- PHOTO_06 (standing row) follows IMG_2064 (group standing on set).
+- PHOTO_06 (standing row) follows IMG_2068 (five women standing on set).
+- PHOTO_03 (coffee ceremony) also follows IMG_5696 (coffee group with the photographer).
+- PHOTO_01 is preceded by the camera-screen moment IMG_5700.
 PHOTO_02, PHOTO_04 and PHOTO_05 are detail shots without a matching BTS clip yet; they sit in a detail sequence.
 
 ## Text placement
@@ -46,7 +48,6 @@ No retention data exists yet, and no performance is claimed. Pacing was checked 
 
 ## Technical limits
 - No editable project file (DaVinci Resolve, Premiere Pro, Final Cut Pro) has been produced or verified. The scripts and timeline JSON are the editable source for now.
-- The third batch of behind-the-scenes clips (IMG_5674–5723 and related) has been inventoried but not reviewed, so it is not in the edit.
 - The reference recording shows another creator's post, so it informs pacing only. No footage, branding or wording from it is used.
 - The music is the audio of an Instagram sound-page screen recording. It has not been confirmed as the original Tropical track.
 
