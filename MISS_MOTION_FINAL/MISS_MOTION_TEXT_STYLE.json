@@ -1,0 +1,47 @@
+{
+  "project": "THE BEAUTY WE INHERIT - BEHIND THE VISION 001",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safe_zone_note": "keep text clear of the top 250 px and bottom 340 px of the frame (platform UI)"
+  },
+  "fonts": {
+    "title": {
+      "family": "Liberation Serif (Times-style serif)",
+      "size_px": 112,
+      "colour": "#F5F0E8",
+      "source": "open-source font; matches the serif in the concept book"
+    },
+    "supporting": {
+      "family": "Liberation Sans",
+      "size_px": 40,
+      "colour": "#C4A87A",
+      "source": "open-source font; sans for supporting text"
+    },
+    "caption_overlay": {
+      "family": "Liberation Serif",
+      "size_px": 64,
+      "colour": "#F5F0E8",
+      "shadow": "black 35%, 2 px offset",
+      "backing_box": "black 38% opacity, 22 px padding"
+    }
+  },
+  "placement": {
+    "caption_default": "centred horizontally, top of block at y = 1380 px (lower third); two lines 88 px apart",
+    "caption_on_photo_reveal": "centred, top of block at y = 200 px (clear of the faces)",
+    "title_card": "centred stack: MISS MOTION PRESENTS y=470; THE BEAUTY y=640; WE INHERIT y=790; A Habesha Heritage Editorial y=960; signature lines y=1140 and 1215; closing line y=1340"
+  },
+  "colour": {
+    "background": "#231B18",
+    "ivory": "#F5F0E8",
+    "gold": "#C4A87A",
+    "source": "concept book palette"
+  },
+  "animation": {
+    "captions": "hard cut in and out (no fades in the current draft)",
+    "photo_reveals": "hard cut; group photos shown as a 16:9 band over a blurred copy of the same photo",
+    "title_card": "static, 4 s"
+  },
+  "note": "The draft as rendered uses hard cuts only. Soft fades listed in the brief are not in this version."
+}
