@@ -28,31 +28,34 @@ W, H, FPS = 1080, 1920, 30
 IVORY = "0xF5F0E8"  # cream, from the concept book
 GOLD = "0xC4A87A"
 BG = "0x231B18"    # deep brown, from the concept book
-TITLE_CARD_SECONDS = 4.0
+TITLE_CARD_SECONDS = 3.5
 
 # Creative order. Each final photo follows the behind-the-scenes moment it matches:
-#   PHOTO_01 <- IMG_5670 (group on set), PHOTO_03 <- IMG_5628 (coffee pour),
-#   PHOTO_06 <- IMG_2064 (group standing on set). PHOTO_02/04/05 have no matching BTS clip yet.
+#   PHOTO_01 <- IMG_5670 (group on set), camera-screen moment IMG_5700 before it
+#   PHOTO_03 <- IMG_5628 (coffee pour) then IMG_5696 (coffee group with the photographer)
+#   PHOTO_06 <- IMG_2068 (five women standing on set)
+#   PHOTO_02/04/05 have no matching BTS clip yet.
 #   ss = source in-point (s); dur = length to keep (None = to the end)
-#   still = True for a final photograph held on screen (dur required)
+#   still = True for a final photograph held on screen (dur required); band = horizontal group crop
 SEGMENTS = [
     dict(name="IMG_5621", file="758a84a3-IMG_5621.mp4", ss=2.2, note="hook: model laughing in woven hat"),
-    dict(name="IMG_5665", file="13848917-IMG_5665.mp4", ss=0.0, note="veil moment"),
+    dict(name="IMG_5665", file="13848917-IMG_5665.mp4", ss=0.0, dur=2.5, note="veil moment"),
     dict(name="IMG_5619", file="f691572f-IMG_5619.mp4", ss=0.0, note="full-length portrait with hat"),
-    dict(name="IMG_5663", file="21511241-IMG_5663.mp4", ss=0.0, note="sisterhood: group laughing"),
-    dict(name="IMG_5632", file="16671bde-IMG_5632.mp4", ss=0.0, note="BTS: unpacking the shoot props"),
-    dict(name="IMG_5067", file="4b94e5f3-IMG_5067.mp4", ss=1.5, dur=3.0, note="BTS: makeup and styling"),
-    dict(name="IMG_5671", file="1c63a7e1-IMG_5671.mp4", ss=3.0, dur=3.0, note="BTS: photographer directing the group"),
+    dict(name="IMG_5663", file="21511241-IMG_5663.mp4", ss=0.0, dur=2.6, note="sisterhood: group laughing"),
+    dict(name="IMG_5067", file="4b94e5f3-IMG_5067.mp4", ss=1.5, dur=2.5, note="BTS: makeup and styling"),
+    dict(name="IMG_5671", file="1c63a7e1-IMG_5671.mp4", ss=3.0, dur=2.5, note="BTS: photographer directing the group"),
+    dict(name="IMG_5700", file="bdfa5837-IMG_5700.mp4", ss=0.0, dur=2.0, note="BTS: group photo seen on the camera screen"),
     dict(name="IMG_5670", file="1b766964-IMG_5670.mp4", ss=4.5, dur=2.5, note="BTS: group composed on set (matches PHOTO_01)"),
-    dict(name="PHOTO_01", file="6fa1c3ac-image.jpg", still=True, dur=3.0, band=0.3, note="final photo: seated group with tray (hero reveal)"),
+    dict(name="PHOTO_01", file="6fa1c3ac-image.jpg", still=True, dur=2.5, band=0.3, note="final photo: seated group with tray (hero reveal)"),
     dict(name="IMG_5624", file="e550a126-IMG_5624.mp4", ss=0.0, note="mirror detail: hair and embroidered cuff"),
     dict(name="PHOTO_05", file="4bc605a4-image.jpg", still=True, dur=1.5, note="final photo: necklace detail"),
     dict(name="PHOTO_04", file="29b8aedd-image.jpg", still=True, dur=2.0, note="final photo: hands together"),
     dict(name="PHOTO_02", file="0bef5fa6-image.jpg", still=True, dur=1.8, note="final photo: close-up portraits"),
-    dict(name="IMG_5628", file="79cbeb50-IMG_5628.mp4", ss=0.0, note="BTS: coffee pour (matches PHOTO_03)"),
-    dict(name="PHOTO_03", file="176804d6-image.jpg", still=True, dur=2.5, band=0.2, note="final photo: coffee ceremony group"),
-    dict(name="IMG_2064", file="fbaadd69-IMG_2064.mov", ss=0.0, dur=2.5, crop_4k=True, note="BTS: group standing on set (matches PHOTO_06, 4K cropped 9:16)"),
-    dict(name="PHOTO_06", file="e73efbea-image.jpg", still=True, dur=2.5, band=0.1, note="final photo: standing row"),
+    dict(name="IMG_5628", file="79cbeb50-IMG_5628.mp4", ss=0.0, note="BTS: coffee pour"),
+    dict(name="IMG_5696", file="ae3e824d-IMG_5696.mp4", ss=4.0, dur=2.0, note="BTS: coffee group with the photographer (matches PHOTO_03)"),
+    dict(name="PHOTO_03", file="176804d6-image.jpg", still=True, dur=2.0, band=0.2, note="final photo: coffee ceremony group"),
+    dict(name="IMG_2068", file="5f1bbabb-IMG_2068.mp4", ss=0.0, dur=2.0, note="BTS: five women standing on set (matches PHOTO_06)"),
+    dict(name="PHOTO_06", file="e73efbea-image.jpg", still=True, dur=2.2, band=0.1, note="final photo: standing row"),
 ]
 
 # Text overlays, anchored to a segment by name (start = that segment's start + offset).
@@ -62,9 +65,9 @@ TEXT_LINES = [
     dict(start_seg="IMG_5665", offset=0.20, dur=2.2, y=1380, lines=["For me, it started with a vision."]),
     dict(start_seg="IMG_5663", offset=0.20, dur=2.6, y=1380, lines=["To bring culture, creativity", "and community together."]),
     dict(start_seg="IMG_5628", offset=0.10, dur=1.5, y=1380, lines=["From the smallest details\u2026"]),
-    dict(start_seg="IMG_2064", offset=0.20, dur=2.2, y=1380, lines=["\u2026to the moments in between."]),
-    dict(start_seg="PHOTO_01", offset=0.25, dur=2.7, y=200, lines=["A vision to celebrate Habesha beauty,", "culture and sisterhood."]),
-    dict(start_seg="PHOTO_06", offset=0.20, dur=2.2, y=200, lines=["It's about telling stories", "that deserve to be seen."]),
+    dict(start_seg="IMG_5696", offset=0.20, dur=1.7, y=1380, lines=["\u2026to the moments in between."]),
+    dict(start_seg="PHOTO_01", offset=0.25, dur=2.2, y=200, lines=["A vision to celebrate Habesha beauty,", "culture and sisterhood."]),
+    dict(start_seg="PHOTO_06", offset=0.20, dur=1.9, y=200, lines=["It's about telling stories", "that deserve to be seen."]),
 ]
 
 TITLE_LINES = [
