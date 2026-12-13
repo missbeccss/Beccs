@@ -161,7 +161,7 @@ def add_text(src, out, overlays):
             tf = write_text(f"ov_{n}_{k}.txt", line)
             filters.append(
                 "drawtext=textfile='%s':fontfile='%s':fontsize=64:fontcolor=%s:"
-                "shadowcolor=black@0.35:shadowx=2:shadowy=2:"
+                "box=1:boxcolor=black@0.38:boxborderw=22:"
                 "x=(w-text_w)/2:y=%d:enable='between(t,%.3f,%.3f)'"
                 % (tf, FONT_SERIF, IVORY, ov["y"] + k * 88, ov["start"], ov["end"])
             )
