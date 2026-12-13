@@ -8,11 +8,11 @@
     "codec": "H.264 yuv420p",
     "audio": "AAC 192k"
   },
-  "duration_seconds": 42.833,
+  "duration_seconds": 44.233,
   "music": {
     "source": "audio track of 'Tropical' sound-page screen recording",
     "source_offset": 0.0,
-    "used_duration": 42.833,
+    "used_duration": 44.233,
     "rights_confirmed": false,
     "note": "Preview only. Publication needs confirmed rights or the platform's own audio."
   },
@@ -74,102 +74,102 @@
     },
     {
       "index": 5,
-      "source": "79cbeb50-IMG_5628.mp4",
-      "name": "IMG_5628",
-      "kind": "video",
-      "source_in": 0.0,
-      "duration": 1.567,
-      "timeline_start": 13.0,
-      "timeline_end": 14.567,
-      "note": "coffee ceremony detail, pouring"
-    },
-    {
-      "index": 6,
-      "source": "fbaadd69-IMG_2064.mov",
-      "name": "IMG_2064",
-      "kind": "video",
-      "source_in": 0.0,
-      "duration": 3.6,
-      "timeline_start": 14.567,
-      "timeline_end": 18.167,
-      "note": "group on set (4K, cropped 9:16)"
-    },
-    {
-      "index": 7,
       "source": "4b94e5f3-IMG_5067.mp4",
       "name": "IMG_5067",
       "kind": "video",
       "source_in": 1.5,
       "duration": 3.0,
-      "timeline_start": 18.167,
-      "timeline_end": 21.167,
+      "timeline_start": 13.0,
+      "timeline_end": 16.0,
       "note": "BTS: makeup and styling"
     },
     {
-      "index": 8,
+      "index": 6,
       "source": "1c63a7e1-IMG_5671.mp4",
       "name": "IMG_5671",
       "kind": "video",
       "source_in": 3.0,
       "duration": 3.0,
-      "timeline_start": 21.167,
-      "timeline_end": 24.167,
+      "timeline_start": 16.0,
+      "timeline_end": 19.0,
       "note": "BTS: photographer directing the group"
     },
     {
-      "index": 9,
+      "index": 7,
+      "source": "1b766964-IMG_5670.mp4",
+      "name": "IMG_5670",
+      "kind": "video",
+      "source_in": 4.5,
+      "duration": 2.5,
+      "timeline_start": 19.0,
+      "timeline_end": 21.5,
+      "note": "BTS: group composed on set (matches PHOTO_01)"
+    },
+    {
+      "index": 8,
       "source": "6fa1c3ac-image.jpg",
       "name": "PHOTO_01",
       "kind": "photo",
       "source_in": 0.0,
       "duration": 3.0,
-      "timeline_start": 24.167,
-      "timeline_end": 27.167,
+      "timeline_start": 21.5,
+      "timeline_end": 24.5,
       "note": "final photo: seated group with tray (hero reveal)"
     },
     {
-      "index": 10,
+      "index": 9,
       "source": "e550a126-IMG_5624.mp4",
       "name": "IMG_5624",
       "kind": "video",
       "source_in": 0.0,
       "duration": 1.367,
-      "timeline_start": 27.167,
-      "timeline_end": 28.533,
+      "timeline_start": 24.5,
+      "timeline_end": 25.867,
       "note": "mirror detail: hair and embroidered cuff"
     },
     {
-      "index": 11,
+      "index": 10,
       "source": "4bc605a4-image.jpg",
       "name": "PHOTO_05",
       "kind": "photo",
       "source_in": 0.0,
       "duration": 1.5,
-      "timeline_start": 28.533,
-      "timeline_end": 30.033,
+      "timeline_start": 25.867,
+      "timeline_end": 27.367,
       "note": "final photo: necklace detail"
     },
     {
-      "index": 12,
+      "index": 11,
       "source": "29b8aedd-image.jpg",
       "name": "PHOTO_04",
       "kind": "photo",
       "source_in": 0.0,
       "duration": 2.0,
-      "timeline_start": 30.033,
-      "timeline_end": 32.033,
+      "timeline_start": 27.367,
+      "timeline_end": 29.367,
       "note": "final photo: hands together"
     },
     {
-      "index": 13,
+      "index": 12,
       "source": "0bef5fa6-image.jpg",
       "name": "PHOTO_02",
       "kind": "photo",
       "source_in": 0.0,
       "duration": 1.8,
-      "timeline_start": 32.033,
-      "timeline_end": 33.833,
+      "timeline_start": 29.367,
+      "timeline_end": 31.167,
       "note": "final photo: close-up portraits"
+    },
+    {
+      "index": 13,
+      "source": "79cbeb50-IMG_5628.mp4",
+      "name": "IMG_5628",
+      "kind": "video",
+      "source_in": 0.0,
+      "duration": 1.567,
+      "timeline_start": 31.167,
+      "timeline_end": 32.733,
+      "note": "BTS: coffee pour (matches PHOTO_03)"
     },
     {
       "index": 14,
@@ -178,30 +178,41 @@
       "kind": "photo",
       "source_in": 0.0,
       "duration": 2.5,
-      "timeline_start": 33.833,
-      "timeline_end": 36.333,
+      "timeline_start": 32.733,
+      "timeline_end": 35.233,
       "note": "final photo: coffee ceremony group"
     },
     {
       "index": 15,
+      "source": "fbaadd69-IMG_2064.mov",
+      "name": "IMG_2064",
+      "kind": "video",
+      "source_in": 0.0,
+      "duration": 2.5,
+      "timeline_start": 35.233,
+      "timeline_end": 37.733,
+      "note": "BTS: group standing on set (matches PHOTO_06, 4K cropped 9:16)"
+    },
+    {
+      "index": 16,
       "source": "e73efbea-image.jpg",
       "name": "PHOTO_06",
       "kind": "photo",
       "source_in": 0.0,
       "duration": 2.5,
-      "timeline_start": 36.333,
-      "timeline_end": 38.833,
+      "timeline_start": 37.733,
+      "timeline_end": 40.233,
       "note": "final photo: standing row"
     },
     {
-      "index": 16,
+      "index": 17,
       "source": "generated",
       "name": "TITLE_CARD",
       "kind": "card",
       "source_in": 0.0,
       "duration": 4.0,
-      "timeline_start": 38.833,
-      "timeline_end": 42.833,
+      "timeline_start": 40.233,
+      "timeline_end": 44.233,
       "note": "closing signature, colours taken from the supplied card"
     }
   ],
@@ -233,24 +244,24 @@
       "y": 1380
     },
     {
-      "start": 13.15,
-      "end": 14.65,
+      "start": 31.267,
+      "end": 32.767,
       "lines": [
         "From the smallest details…"
       ],
       "y": 1380
     },
     {
-      "start": 14.767,
-      "end": 16.967,
+      "start": 35.433,
+      "end": 37.633,
       "lines": [
         "…to the moments in between."
       ],
       "y": 1380
     },
     {
-      "start": 24.417,
-      "end": 27.117,
+      "start": 21.75,
+      "end": 24.45,
       "lines": [
         "A vision to celebrate Habesha beauty,",
         "culture and sisterhood."
@@ -258,8 +269,8 @@
       "y": 200
     },
     {
-      "start": 36.533,
-      "end": 38.733,
+      "start": 37.933,
+      "end": 40.133,
       "lines": [
         "It's about telling stories",
         "that deserve to be seen."
