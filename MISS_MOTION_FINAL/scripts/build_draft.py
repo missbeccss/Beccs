@@ -44,15 +44,15 @@ SEGMENTS = [
     dict(name="IMG_5067", file="4b94e5f3-IMG_5067.mp4", ss=1.5, dur=3.0, note="BTS: makeup and styling"),
     dict(name="IMG_5671", file="1c63a7e1-IMG_5671.mp4", ss=3.0, dur=3.0, note="BTS: photographer directing the group"),
     dict(name="IMG_5670", file="1b766964-IMG_5670.mp4", ss=4.5, dur=2.5, note="BTS: group composed on set (matches PHOTO_01)"),
-    dict(name="PHOTO_01", file="6fa1c3ac-image.jpg", still=True, dur=3.0, note="final photo: seated group with tray (hero reveal)"),
+    dict(name="PHOTO_01", file="6fa1c3ac-image.jpg", still=True, dur=3.0, band=0.3, note="final photo: seated group with tray (hero reveal)"),
     dict(name="IMG_5624", file="e550a126-IMG_5624.mp4", ss=0.0, note="mirror detail: hair and embroidered cuff"),
     dict(name="PHOTO_05", file="4bc605a4-image.jpg", still=True, dur=1.5, note="final photo: necklace detail"),
     dict(name="PHOTO_04", file="29b8aedd-image.jpg", still=True, dur=2.0, note="final photo: hands together"),
     dict(name="PHOTO_02", file="0bef5fa6-image.jpg", still=True, dur=1.8, note="final photo: close-up portraits"),
     dict(name="IMG_5628", file="79cbeb50-IMG_5628.mp4", ss=0.0, note="BTS: coffee pour (matches PHOTO_03)"),
-    dict(name="PHOTO_03", file="176804d6-image.jpg", still=True, dur=2.5, note="final photo: coffee ceremony group"),
+    dict(name="PHOTO_03", file="176804d6-image.jpg", still=True, dur=2.5, band=0.2, note="final photo: coffee ceremony group"),
     dict(name="IMG_2064", file="fbaadd69-IMG_2064.mov", ss=0.0, dur=2.5, crop_4k=True, note="BTS: group standing on set (matches PHOTO_06, 4K cropped 9:16)"),
-    dict(name="PHOTO_06", file="e73efbea-image.jpg", still=True, dur=2.5, note="final photo: standing row"),
+    dict(name="PHOTO_06", file="e73efbea-image.jpg", still=True, dur=2.5, band=0.1, note="final photo: standing row"),
 ]
 
 # Text overlays, anchored to a segment by name (start = that segment's start + offset).
@@ -108,6 +108,20 @@ def make_segment(i, seg):
     if seg.get("crop_4k"):
         # 3840x2160 landscape -> 9:16 centre crop 1215x2160, then scale to 1080x1920
         vf = "crop=1215:2160:1312:0,scale=%d:%d,fps=%d,setsar=1" % (W, H, FPS)
+    elif seg.get("still") and seg.get("band") is not None:
+        # Group photo shown horizontally: a 16:9 band from the photo (faces kept, band position
+        # set by "band" from 0 = top to 1 = bottom) over a blurred copy of the same photo.
+        fc = ("[0:v]split=2[a][b];"
+              "[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=24:6,"
+              "eq=brightness=-0.08[bg];"
+              "[b]crop=iw:iw*9/16:0:(ih-iw*9/16)*%s,scale=%d:-2[fg];"
+              "[bg][fg]overlay=0:(H-h)/2,fps=%d,setsar=1,format=yuv420p[v]"
+              % (W, H, W, H, seg["band"], W, FPS))
+        cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-i", src,
+               "-t", str(seg["dur"]), "-an", "-filter_complex", fc, "-map", "[v]"]
+        cmd += encode_args() + [out]
+        run(cmd)
+        return out, probe_duration(out)
     elif seg.get("still"):
         # Photographs: centre-crop to 9:16 without stretching, then scale
         vf = "crop=trunc(ih*9/16/2)*2:ih,scale=%d:%d,fps=%d,setsar=1" % (W, H, FPS)
