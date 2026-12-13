@@ -25,9 +25,9 @@ FONT_SERIF = "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
 FONT_SANS = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
 
 W, H, FPS = 1080, 1920, 30
-IVORY = "0xF3EEE3"
+IVORY = "0xF5F0E8"  # cream, from the concept book
 GOLD = "0xC4A87A"
-BG = "0x201C18"
+BG = "0x231B18"    # deep brown, from the concept book
 TITLE_CARD_SECONDS = 4.0
 
 # Creative order (first-cut judgement).
@@ -72,6 +72,7 @@ TITLE_LINES = [
     ("A Habesha Heritage Editorial", 960, FONT_SANS, 40, GOLD),
     ("Creative Concept by MissBeccs", 1140, FONT_SANS, 46, IVORY),
     ("Brought to Life by MISS MOTION", 1215, FONT_SANS, 46, IVORY),
+    ("Together, we create something to be proud of.", 1340, FONT_SANS, 34, IVORY),
 ]
 
 
